@@ -22,7 +22,7 @@ for a Google Cloud deployment, `deploy/README.md`. A draft announcement and fund
 | `DUPLICATE` | Same problem as `canonical_problem_id` (e.g. Div. 1 A and Div. 2 C) | `dedupProblems.py` |
 | `WAITING_FOR_TUTORIAL` | The contest is over by 2 hours; looking for the tutorial | `contestProtector.py` |
 | `TUTORIAL_FOUND` | The official tutorial text is stored | `findTutorials.py` |
-| `HINTS_GENERATED` | Five hints are stored and can be served | `generateHints.py` |
+| `HINTS_GENERATED` | 2 to 5 hints are stored and can be served | `generateHints.py` |
 | `FAILED` | Gave up; the reason is in `problems.last_error` | `mainChecker.py` |
 
 Not built: the browser extension. Hints are never generated for, or served from, a contest that is not over.
